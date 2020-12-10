@@ -1,8 +1,10 @@
-## .ENV
+## .env
 
-`PORT=`
-`#SQL DATABASE`
-`SQL_USER =`
-`SQL_PASSWORD =`
-`SQL_SERVER= `
-`SQL_DATABASE=` 
+* PORT=
+* #SQL DATABASE
+* SQL_USER =
+* SQL_PASSWORD =
+* SQL_SERVER= 
+* SQL_DATABASE=
+***
+  
